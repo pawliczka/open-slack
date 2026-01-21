@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Automatyczne otwarcie Slack</title>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            // Czas w milisekundach, np. 5000 = 5 sekund
+            const delay = 5000;
+
+            setTimeout(function() {
+                // Próba otwarcia aplikacji Slack
+                window.location.href = "slack://open";
+            }, delay);
+        });
+    </script>
+</head>
+<body>
+    <h1>Za chwilę zostanie otwarty Slack...</h1>
+    <p>Jeśli nic się nie dzieje – sprawdź czy masz zainstalowaną aplikację Slack.</p>
+</body>
+</html>
